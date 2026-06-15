@@ -1,0 +1,4 @@
+interface:
+  display_name: "照片人脸隐私化"
+  short_description: "本地检测照片人脸并生成模糊、马赛克、贴纸三档隐私化副本"
+  default_prompt: "Use $photo-face-privacy to process my local photo folder, create blur, pixelate, and emoji-sticker redacted copies, and report the preview and review status."
