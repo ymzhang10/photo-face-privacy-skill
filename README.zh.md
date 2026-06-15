@@ -22,13 +22,13 @@
 发布后：
 
 ```bash
-npx skills add OWNER/photo-face-privacy-skill
+npx skills add ymzhang10/photo-face-privacy-skill
 ```
 
 手动安装到 Codex：
 
 ```bash
-git clone https://github.com/OWNER/photo-face-privacy-skill.git
+git clone https://github.com/ymzhang10/photo-face-privacy-skill.git
 mkdir -p "$HOME/.codex/skills"
 cp -R photo-face-privacy-skill/skills/* "$HOME/.codex/skills/"
 ```

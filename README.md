@@ -25,13 +25,13 @@ blur, pixelate, and emoji-sticker redacted copies.
 After publishing this repository:
 
 ```bash
-npx skills add OWNER/photo-face-privacy-skill
+npx skills add ymzhang10/photo-face-privacy-skill
 ```
 
 Manual Codex install:
 
 ```bash
-git clone https://github.com/OWNER/photo-face-privacy-skill.git
+git clone https://github.com/ymzhang10/photo-face-privacy-skill.git
 mkdir -p "$HOME/.codex/skills"
 cp -R photo-face-privacy-skill/skills/* "$HOME/.codex/skills/"
 ```

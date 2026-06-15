@@ -43,7 +43,7 @@ $forbidden_paths"
 echo "checking sensitive strings..."
 if command -v rg >/dev/null 2>&1; then
   if rg -n \
-    'qicaichao|七彩巢|SynologyDrive-7Color|小小的我|宁波市|江北|ymzhang|学员个人介绍|WECHAT_APP_SECRET\s*=|access_token[=: ][A-Za-z0-9._-]{20,}|media_id[=: ][A-Za-z0-9._-]{20,}' \
+    'qicaichao|七彩巢|SynologyDrive-7Color|小小的我|宁波市|江北|/Users/ymzhang|学员个人介绍|WECHAT_APP_SECRET\s*=|access_token[=: ][A-Za-z0-9._-]{20,}|media_id[=: ][A-Za-z0-9._-]{20,}' \
     . --glob '!scripts/validate.sh'; then
     fail "sensitive or local-only string matched"
   fi

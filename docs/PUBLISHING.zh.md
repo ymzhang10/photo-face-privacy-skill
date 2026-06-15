@@ -16,7 +16,7 @@ git status --short
 创建并推送：
 
 ```bash
-gh repo create OWNER/photo-face-privacy-skill --public --source=. --remote=origin --push
+gh repo create ymzhang10/photo-face-privacy-skill --public --source=. --remote=origin --push
 ```
 
 发布后检查 README、Actions、`skills/photo-face-privacy/`，确认没有源照片、处理结果、预览图、私有报告、`.env` 或本地档案。
